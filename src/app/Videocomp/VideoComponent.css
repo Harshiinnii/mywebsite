@@ -1,0 +1,147 @@
+*{
+    margin: 0;
+    padding:0;
+    box-sizing: border-box;
+
+}
+
+.videocontainer{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+    margin:20px 0px;
+}
+
+.video-media{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    position:relative;
+}
+.videostack{
+  position: relative;
+  width: 342px;
+
+  aspect-ratio:9/16;
+}
+
+.videocard{
+    width: 100%;
+    height: 100%;
+  position: absolute;
+
+  overflow: hidden;
+  background: #000;
+  transition: transform 0.01s ease;
+
+  transform-origin:  center;
+
+}
+
+
+.videocard .video{
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+@media (max-width: 768px) {
+  .videostack{
+    width: 100%;
+    height: 100%;
+  }
+}
+
+
+
+
+.leftarrow,
+.rightarrow{
+    
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 40px;
+  height: 40px;
+  background: url("https://imagescdn.tasva.com/img/app/brands/tasva/sprite_v14.png");
+  background-size: 1310px;
+  background-position: center;
+  background-color: rgba(194,194,194,0.8);
+  border-radius: 50%        ;
+  cursor: pointer;
+  pointer-events: auto;
+ 
+}
+
+.leftarrow{
+
+  left: 20px;
+  background-position: -2015px 1175px;
+transform: rotate(180deg);
+}
+
+.rightarrow{
+  right: 20px;
+  background-position: -2015px 1175px;
+ 
+}
+
+.mobileview {
+  width: 430px;
+  height: 70vh;
+  overflow: hidden;
+  position: relative;
+}
+
+.mobiletrack {
+  height: 100%;
+  transition: transform 0.4s ease;
+}
+
+.mobileslide {
+  height: 100%;
+}
+
+.mobileslide video {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.spriteholder {
+  position: absolute;
+  right: 12px;              
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 10;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;               
+}
+.arrow {
+  all: unset;
+  cursor: pointer;
+  color: white;             
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.arrow:hover {
+  opacity: 0.85;
+}
+.arrow-svg {
+  width: 35px;
+  height: 35px;
+}
+.arrow.up .arrow-svg {
+  transform: rotate(90deg);
+}
+
+.arrow.down .arrow-svg {
+  transform: rotate(-90deg);
+}
+

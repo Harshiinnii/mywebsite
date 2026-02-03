@@ -1,0 +1,80 @@
+.header {
+  width: 100%;
+  height: 60px;
+  padding: 15px 20px;
+
+ 
+
+  display: flex;
+  justify-content: space-between;
+}
+
+.sprite.hamburger{
+  width: 22px;
+  height: 20px;
+
+  background-image: url("https://imagescdn.tasva.com/img/app/brands/tasva/sprite_v14.png");
+  background-position: 1012px 1059px; /* IMPORTANT: negative values */
+  background-size: 1247px auto;
+
+  display: inline-block;
+}
+.sprite.tasva {
+  width: 135px;
+  height: 30px;
+
+  background-image: url("https://imagescdn.tasva.com/img/app/brands/tasva/sprite_v14.png");
+  background-position: 1229px 870px; /* IMPORTANT: negative values */
+  background-size: 1247px auto;
+
+  display: inline-block;
+}
+
+.lbox{
+    width: 45px;
+    height: 25px;
+    justify-content: center;
+    align-items: center;
+   
+}
+
+.rbox{
+    height: 27px;
+    display: flex;
+    width: 100px;
+    justify-content: space-between;
+}
+
+.sprite.search{
+    width: 22px;
+  height: 22px;
+
+  background-image: url("https://imagescdn.tasva.com/img/app/brands/tasva/sprite_v14.png");
+  background-position: 1099px 1060px; /* IMPORTANT: negative values */
+  background-size: 1247px auto;
+
+  display: inline-block;
+
+}
+.sprite.heart{
+    width: 24px;
+  height: 27px;
+
+  background-image: url("https://imagescdn.tasva.com/img/app/brands/tasva/sprite_v14.png");
+  background-position: 1227px 1060px; /* IMPORTANT: negative values */
+  background-size: 1247px auto;
+
+  display: inline-block;
+
+}
+.sprite.cart{
+    width: 22px;
+  height: 22px;
+
+  background-image: url("https://imagescdn.tasva.com/img/app/brands/tasva/sprite_v14.png");
+  background-position: -109px 1060px; /* IMPORTANT: negative values */
+  background-size: 1247px auto;
+
+  display: inline-block;
+
+}

@@ -1,0 +1,112 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+
+.hero-banner{
+  width: 100%;
+}
+
+
+.hero-media{
+  width: 100%;
+  /* aspect-ratio: 5 / 8;   ✅ mobile ratio */
+  overflow: hidden;
+  position: relative;
+}
+
+.carouseltrack{
+  display: flex;
+  /* height: 100%;          🔑 */
+  transition: transform 0.5s ease-in-out;
+}
+
+.carouselimg{
+  width: 100%;
+  /* height: 100%;          🔑 */
+  flex-shrink: 0;
+  object-fit: cover;
+}
+.dots{
+    display:flex;
+    justify-content: center;
+    gap: 8px;
+    margin-top: 10px;
+}
+
+.dots{
+    display:flex;
+    justify-content: center;
+    gap: 8px;
+    margin-top: 10px;
+ 
+}
+
+.dot {
+  width: 8px;
+  height: 8px;
+  background: #817b7b;
+  border-radius: 50%;
+  cursor: pointer;
+
+}
+
+.dot.active {
+  background: #000;
+}
+
+.spriteholderr{
+  position: absolute;
+  top: 50%;
+  width: 100%;
+  transform: translateY(-50%);
+  z-index: 5;
+  pointer-events: none;
+}
+
+
+.leftarroww,
+.rightarroww{
+  position: absolute;
+  width: 24px;
+  height: 24px; 
+  background: url("https://imagescdn.tasva.com/img/app/brands/tasva/sprite_v14.png");
+  background-size: 1310px;
+  background-color: rgba(194,194,194,0.8);
+  border-radius: 4px;
+  cursor: pointer;
+  pointer-events: auto;
+}
+
+.leftarroww{
+  left: 20px;
+  background-position: -2023px 1167px;
+transform: rotate(180deg);
+}
+
+.rightarroww{
+  right: 20px;
+  background-position: -2023px 1166px;
+ 
+}
+
+@media(max-width:1023px){
+    .hero-media{
+        aspect-ratio:5/8;
+       
+    }
+    .carouseltrack{
+        height:100%;
+    }
+    .carouselimg{
+        height:100%;
+        object-position: 10%;
+    }
+
+    .spriteholderr{
+        display: none   ;
+    }
+}
