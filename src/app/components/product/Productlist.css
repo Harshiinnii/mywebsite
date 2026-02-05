@@ -94,13 +94,7 @@
 .wishlist.active {
   background-position: -362px 1061px; 
 }
-.sprite.cart{
-  width: 24px;
-  height: 24px;
-  background-position: -105px 1060px; 
-  cursor: pointer;
 
-}
 
 
 .lower {

@@ -1,0 +1,11 @@
+.wishnice{
+    margin-top: 92px;
+  padding: 40px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+.wishlistgrid{
+    margin:10px;
+    display: flex;
+}

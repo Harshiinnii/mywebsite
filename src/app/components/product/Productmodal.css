@@ -1,0 +1,108 @@
+.modal-overlay{
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,0.6);
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    z-index: 9999;
+}
+
+.modal-box{
+    background:white;
+    padding:20px 24px;
+    border-radius:12px;
+    width:330px;
+    position:relative;
+}
+.productd{
+    display: flex;
+    gap: 13px;
+}
+.productd img{
+    width: 48px;
+    height: 78px;
+}
+.productdtext{
+    display: flex;
+    flex-direction: column;
+    font-size: 14px;
+         font-family: 'Noto Sans', sans-serif;
+}
+
+.close-btn img{
+    position:absolute;
+    top:10px;
+    right:10px;
+    width: 25px;
+    height: 25px;
+    cursor:pointer;
+}
+
+.seperator{
+    
+    display: block;
+    margin-top: 11px;
+    margin-bottom: 9px;
+    height: 1px;
+    background-color: #707070;
+
+}
+
+.selectst{
+
+    margin-bottom: 9px;
+    font-size: 14px;
+         font-family: 'Noto Sans', sans-serif;
+}
+
+.selectsize{
+    display: flex;
+    list-style: none;
+}
+
+.selectsize button{
+    width:60px;
+    height: 39px;
+    padding: 10px;
+    border: 1px solid #000;
+    margin: 6px 4px 0 0;
+    border-radius: 15px;
+    text-align: center;
+   
+    font-family: 'Noto Sans', sans-serif;
+    cursor: pointer;
+    
+
+}
+.size-active{
+    background-color:#d8cfa5;
+
+}
+
+.addtobag button{
+    font-size: 12px;
+        font-weight: 700;
+        background-color: #f5eecc;
+        height: 44px;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+   
+        cursor: pointer;
+        width: 100%;
+        margin-top: 15px;
+        padding: 13px 0;
+        letter-spacing: .2px;
+        border:0.5px solid black;
+}
+.addtobag button:hover{
+    background-color: #d8cfa5;
+}
+
+.addtobag button:active,
+.selectsize button:active {
+    background-color: #d8cfa5;
+}

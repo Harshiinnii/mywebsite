@@ -17,7 +17,7 @@ import {
 export default function Product2() {
    const product = [
     {
-      id: 1,
+      id: "p2-1",
       video: "https://cdn7.fireworktv.com/medias/2024/10/7/1728302729-egpoajqd/transcoded/540/TMKU0087YLW.mp4",
       simg:"https://assets.abfrlcdn.com/img/app/product/1/1078026-16668736.jpg",
       name: "Yellow Ochre Zero Point Collar Single Kurta very nice wear",
@@ -25,42 +25,42 @@ export default function Product2() {
       price: "₹ 5,999",
     },
     {
-      id: 2, 
+      id: "p2-2", 
      video: "https://cdn7.fireworktv.com/medias/2024/10/7/1728302729-egpoajqd/transcoded/540/TMKU0087YLW.mp4",
        simg:	"https://assets.abfrlcdn.com/img/app/product/1/1077449-16665490.JPG",
       name: "Ivory Kurta Dark light pattern diamond Set super quality",
       price: "₹ 6,499",
     },
     {
-      id: 3,
+      id: "p2-3",
       video: "https://cdn1.fireworktv.com/medias/2024/10/7/1728302955-iugjychf/transcoded/540/TMKU0091GRN.mp4",
       name: "Pink Embroidered Kurta",
       simg:"https://assets.abfrlcdn.com/img/app/product/1/1077443-16665460.jpg",
       price: "₹ 5,499",
     },
     {
-      id: 4,
+      id: "p2-4",
       video: "https://cdn1.fireworktv.com/medias/2024/10/7/1728300875-begwpkqr/transcoded/540/TMKS0045PIN.mp4",
       name: "Beige Kurta Bundi",
       simg:"https://assets.abfrlcdn.com/img/app/product/1/1077443-16665460.jpg",
       price: "₹ 6,999",
     },
     {
-      id: 5,
+      id: "p2-5",
       video: "https://cdn4.fireworktv.com/medias/2024/8/9/1723200743-igfsqxto/transcoded/540/TMKJBB1619Lilac.mp4",
       name: "Blue Festive Kurta",
       simg:"https://assets.abfrlcdn.com/img/app/product/1/1077459-16665548.jpg",
       price: "₹ 4,999",
     },
     {
-      id: 6,
+      id: "p2-6",
       video: "https://cdn4.fireworktv.com/medias/2024/8/9/1723200743-igfsqxto/transcoded/540/TMKJBB1619Lilac.mp4",
       name: "Blue Festive Kurta",
       simg:"https://assets.abfrlcdn.com/img/app/product/1/1077459-16665548.jpg",
       price: "₹ 4,999",
     },
     {
-      id: 7,
+      id: "p2-7",
       video: "https://cdn7.fireworktv.com/medias/2024/10/7/1728302729-egpoajqd/transcoded/540/TMKU0087YLW.mp4",
       simg:"https://assets.abfrlcdn.com/img/app/product/1/1078026-16668736.jpg",
       name: "Yellow Ochre Zero Point Collar Single Kurta very nice wear",
@@ -68,7 +68,7 @@ export default function Product2() {
       price: "₹ 5,999",
     },
     {
-      id: 8,
+      id: "p2-8",
       video: "https://cdn7.fireworktv.com/medias/2024/10/7/1728302729-egpoajqd/transcoded/540/TMKU0087YLW.mp4",
       simg:"https://assets.abfrlcdn.com/img/app/product/1/1078026-16668736.jpg",
       name: "Yellow Ochre Zero Point Collar Single Kurta very nice wear",

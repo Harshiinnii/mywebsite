@@ -2,11 +2,13 @@
   width: 100%;
   height: 60px;
   padding: 15px 20px;
-
- 
-
+    
+  position: fixed;
+  z-index: 100;
+  top: 0;
   display: flex;
   justify-content: space-between;
+  background-color: #fff;
 }
 
 .sprite.hamburger{
@@ -68,11 +70,12 @@
 
 }
 .sprite.cart{
-    width: 22px;
-  height: 22px;
+    width: 24px;
+  height: 24px;
+  cursor: pointer;
 
   background-image: url("https://imagescdn.tasva.com/img/app/brands/tasva/sprite_v14.png");
-  background-position: -109px 1060px; /* IMPORTANT: negative values */
+  background-position: -105px 1060px; 
   background-size: 1247px auto;
 
   display: inline-block;

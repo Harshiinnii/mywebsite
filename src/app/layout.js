@@ -2,12 +2,15 @@
 
 import { Provider } from "react-redux";
 import { store } from "../store/store";
-
+import Responsiveheader from "./components/Responsiveheader";
 export default function RootLayout({ children }) {
   return (
     <html>
       <body>
-        <Provider store={store}>{children}</Provider>
+        <Provider store={store}>
+          <Responsiveheader/>
+          {children}
+          </Provider>
       </body>
     </html>
   );

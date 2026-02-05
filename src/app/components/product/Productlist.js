@@ -1,8 +1,10 @@
 "use client";
 
 import "./Productlist.css";
+import ProductModal from "./Productmodal";
 import {Swiper,SwiperSlide} from 'swiper/react';
 import {Navigation} from 'swiper/modules';
+import { useState } from "react";
 import "swiper/css";
 import "swiper/css/free-mode";
 
@@ -75,6 +77,7 @@ const toggleWishlist = (product) => {
   }
 };
 
+const [selectproduct,setSelectproduct]=useState(null)
 
   return (
    <>
@@ -108,7 +111,9 @@ const toggleWishlist = (product) => {
                       }`}
                       onClick={() => toggleWishlist(item)}
             ></span>
-            <span className="sprite cart">
+            <span 
+            className="sprite cart"
+            onClick={()=>setSelectproduct(item)}>
             </span>
 
             </div>
@@ -125,6 +130,12 @@ const toggleWishlist = (product) => {
     </SwiperSlide>
     ))}
     </Swiper>
+{selectproduct && (
+    <ProductModal
+        product={selectproduct}
+        onClose={() => setSelectproduct(null)}
+    />
+)}
 
 
 

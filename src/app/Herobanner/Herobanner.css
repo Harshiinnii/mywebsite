@@ -8,6 +8,7 @@
 
 .hero-banner{
   width: 100%;
+  margin-top:95px ;
 }
 
 
@@ -108,5 +109,10 @@ transform: rotate(180deg);
 
     .spriteholderr{
         display: none   ;
+
+    }
+
+    .hero-banner {
+      margin-top: 60px;
     }
 }

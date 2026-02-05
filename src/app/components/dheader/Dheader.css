@@ -1,0 +1,255 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+   
+  
+}
+.headercomp{
+    position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: 2000;
+}
+
+
+.topheader{
+   
+    height: 32px;
+    background-color: #f5eecc;
+    color: #11110f;
+    font-size: 11px;
+       font-family: 'Noto Sans', sans-serif;
+   
+    display: flex;
+    align-items: center;
+
+    padding: 4px 40px;
+  
+}
+
+.menuright{
+      margin-left: auto;   
+  display: flex;
+  gap: 20px;
+  align-items: center;
+}
+.india{
+    display: flex;
+    gap:5px;
+}
+.sprite.india {
+     background: url(https://imagescdn.tasva.com/img/app/brands/tasva/sprite_v14.png);
+    margin-left: 10px;
+    background-position: -1177px 1015px;
+    background-size: 1247px;
+    width: 24px;
+    height: 17px;
+}
+a{
+    color: #11110f;
+    text-decoration: none;
+}
+.bottomheader{
+    position: relative;
+    height: 60px;
+    display: flex;
+    align-items: center;
+   
+    padding:0px 40px;
+    box-shadow: 0 2px 11px rgba(0, 0, 0, .078);
+   justify-content: space-between;
+     
+    background-color: #fff;
+}
+.middle{
+    display: flex;
+    align-items: center;
+}
+.sprite.tasva{
+    background-position: 1229px 870px;
+    background-size: 1247px;
+    width: 135px;
+    height: 30px;
+
+}
+
+.ddm{
+    position: relative;
+    font-size: 12px;
+     font-family: 'Noto Sans', sans-serif;
+     font-weight: 500;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+   
+    padding: 0px 20px ;
+    cursor: pointer;
+}
+
+.hoverline{
+    width: 50%;
+    height: 1px;
+    background-color: #11110f;
+     margin-top: 6px;          
+    opacity: 0;
+    transition: opacity 0.25s ease;
+}
+
+.ddm:hover .hoverline{
+    opacity: 1;
+}
+
+
+.righticons{
+    display: flex;
+    gap: 30px;
+    align-items: center;
+
+}
+
+.sprite.s{
+    background: url(https://imagescdn.tasva.com/img/app/brands/tasva/sprite_v14.png);
+    background-position: -150px 1061px;
+    background-size: 1247px;
+    scale: 1.05;
+    width: 22px;
+    height: 20px;
+}
+.sprite.h{
+    background: url(https://imagescdn.tasva.com/img/app/brands/tasva/sprite_v14.png);
+    background-position: 1227px 1059px;
+    background-size: 1247px;
+    scale: 1.05;
+    width: 21px;
+    height: 21px;
+}
+
+.wishlist-icon{
+    position: relative;
+    cursor: pointer;
+}
+
+.wishlist-badge{
+    position:absolute;
+    top:-6px;
+    right:-8px;
+
+    background:#e5d176;
+    color:black;
+
+    font-size:10px;
+    font-weight:600;
+
+    width:16px;
+    height:16px;
+    border-radius:50%;
+
+    display:flex;
+    align-items:center;
+    justify-content:center;
+}
+
+.sprite.p{
+    background: url(https://imagescdn.tasva.com/img/app/brands/tasva/sprite_v14.png);
+    background-position: -64px 1059px;
+    background-size: 1247px;
+    scale: 1.05;
+    width: 22px;
+    height: 22px;
+}
+.sprite.c{
+    background: url(https://imagescdn.tasva.com/img/app/brands/tasva/sprite_v14.png);
+    
+    background-position: -107px 1059px;
+    background-size: 1247px;
+    scale: 1.05;
+    width: 21px;
+    height: 21px;
+}
+.sprite.logo{
+    background: url(https://imagescdn.tasva.com/img/app/brands/tasva/sprite_v14.png);
+     scale: 1.05;
+    background-position: -16px 208px;
+    background-size: 1000px;
+    width: 45px;
+    height: 50px;
+}
+
+
+.megamenu {
+  position: fixed;
+  top: 92px;  
+  left: 0;
+  width: 100%;        
+  left: 0;
+
+         
+  background: #fff;
+  box-shadow: 0 2px 11px rgba(0, 0, 0, .078);
+
+  
+
+  padding: 30px 40px;
+  
+  z-index: 3000;
+}
+
+ 
+
+.megacolumn h4 {
+  font-size: 14px;
+  margin-bottom: 12px;
+  text-transform: uppercase;
+   font-family: 'Noto Sans', sans-serif;
+font-weight: 600;
+cursor: pointer;
+
+}
+
+.menu-link {
+  font-size: 14px;
+  margin-bottom: 8px;
+  cursor: pointer;
+  font-weight: 400;
+}
+
+.megamenu-inner{
+    width:100%;
+  
+
+    display:flex;
+    align-items:flex-start;
+    gap:200px;         
+
+}
+
+.mega-columns{
+    display:flex;
+    flex-direction: column;
+  
+    gap: 20px;
+}
+.mega-images{
+    display:flex;
+    gap:20px;
+}
+
+.mega-image{
+    cursor:pointer;
+
+}
+
+.mega-image img{
+    width:288px;
+    height:320px;
+    object-fit:cover;
+
+}
+
+.mega-image p{
+    margin-top:8px;
+    font-size:18px;
+}
+
