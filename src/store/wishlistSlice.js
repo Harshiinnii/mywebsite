@@ -3,7 +3,7 @@ import { createSlice } from "@reduxjs/toolkit";
 const wishlistSlice = createSlice({
   name: "wishlist",
   initialState: {
-    items: [], // store product IDs or product objects
+    items: [], 
   },
   reducers: {
     addToWishlist: (state, action) => {

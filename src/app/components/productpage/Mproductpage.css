@@ -1,0 +1,565 @@
+.mtitle{
+    font-size: 24px;
+    color: #11110f;
+    margin: 20px 0 15px;
+    padding: 0 13px;
+    font-family: "Noto Sans", sans-serif;
+}
+
+.fandshead{
+   display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    padding: 0 10px 16px;
+   
+}
+
+.fands{
+        gap: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+}
+
+.btn{
+    padding: 6px 16px;
+    border: .5px solid #11110f;
+    color: #11110f;
+    font-size: 14px;
+        font-family: "Noto Sans", sans-serif;
+    line-height: 19px;
+    letter-spacing: .42px;
+     cursor: pointer;
+}
+
+.sprite{
+    background: url("https://imagescdn.tasva.com/img/app/brands/tasva/sprite_v14.png");
+    background-size: 1247px;
+ 
+    display: inline-block;
+    margin-left: 10px;
+}
+.sprite.filterIcon {
+    background-position: -23px 1106px;
+  
+    width: 13px;
+      height: 11px;     
+}
+.sprite.sortIcon{
+    background-position: -62px 1106px;
+
+    width: 14px;
+     height: 11px;
+}
+
+.views{
+    gap: 10px;
+    padding: 8px 0;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+     cursor: pointer;
+}
+
+.tile{
+    background-color: #e4e4e4;
+    width: 16px;
+    height: 16px;
+}
+
+.secondtile{
+    gap: 2px;
+    flex-wrap: wrap;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    width: 16px;
+    height: 16px;
+}
+.st{
+    background-color: #2b2b26;
+    width: 7px;
+    height: 7px;
+}
+
+.appliedfilters{
+        margin-bottom: 0;
+    height: auto;
+    padding: 16px 0 0;
+}
+
+
+.plpcontainer{
+    margin-top:10px;
+    padding:0 10px;
+
+    display:grid;
+    grid-template-columns: repeat(2, minmax(0,1fr));
+    column-gap:12px;
+}
+
+.top{
+    width:100%;
+    aspect-ratio: 2 / 3;
+    position:relative;   
+    overflow:hidden;  
+}
+.top .swiper{
+    width:100%;
+    height:100%;
+}
+
+.top .swiper-slide{
+    width:100%;
+    height:100%;
+}
+
+.top img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+}
+
+
+
+.deets{
+    margin-top: 9px;
+    color: #11110f;
+    text-transform: capitalize;
+    margin-bottom: 4px;
+    text-align: left;
+    font-size: 12px;
+    font-family: "Noto Sans",sans-serif;
+    line-height: 20px;
+    letter-spacing: .2px;
+}
+.dtitle{
+    margin-bottom: 4px;
+}
+
+.backdrop{
+    position:fixed;
+    inset:0;
+    background:rgba(0,0,0,.45);
+    z-index:999;
+
+    display:flex;
+    align-items:flex-end;
+}
+
+.bottomSheet{
+    width:100%;
+    background:white;
+
+
+
+    animation:slideUp .3s ease;
+}
+
+@keyframes slideUp{
+    from{
+        transform:translateY(100%);
+    }
+    to{
+        transform:translateY(0);
+    }
+}
+.sortHeader{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+    padding:16px;
+    border-bottom: .1px solid #dcdbdb;
+
+
+    color: #11110f;
+    font-size: 18px;
+    font-family: "Noto Sans",sans-serif;
+    line-height: 21px;
+    letter-spacing: .25px;
+}
+.sorticons{
+    margin: 16px 14px 16px 24px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.sprite.modalCloseIcon {
+    background: url("https://imagescdn.tasva.com/img/app/brands/tasva/sprite_v14.png");
+    background-position: -275px -68px;
+    background-size: 1247px;
+    width: 24px;
+    height: 24px;
+}
+
+
+.sortItem{
+    font-size: 14px;
+    font-family: "Noto Sans",sans-serif;
+    line-height: 19px;
+    letter-spacing: .2px;
+    padding: 0 24px;
+    margin-bottom: 30px;
+
+    display: flex;
+    align-items: center;
+
+    cursor: pointer;
+}
+.sortItemfirst{
+    margin-top: 34px;
+}
+
+
+.filterBackdrop{
+    position:fixed;
+    inset:0;
+
+    background:rgba(0,0,0,.45);
+
+    z-index:999;
+
+    display:flex;
+    justify-content:flex-start; 
+}
+.filterDrawer{
+    width:100vw;
+    height:100vh;
+
+        background-color: #f6f6f6;
+
+    display:flex;
+    flex-direction:column;
+
+    animation:slideRight .28s ease;
+}
+@keyframes slideRight{
+    from{
+        transform:translateX(-100%);
+    }
+    to{
+        transform:translateX(0);
+    }
+}
+.filterHeader{
+    text-transform: capitalize;
+    padding: 18px 24px 21px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, .071);
+    margin-bottom: 8px;
+    background-color: #fff;
+      
+    text-align: center;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    color: #11110f;
+    font-size: 18px;
+    font-family: "Noto Sans",sans-serif;
+    line-height: 21px;
+    letter-spacing: .25px;
+
+    font-weight: 300;
+}
+
+.closebtn{
+    background: url("https://imagescdn.tasva.com/img/app/brands/tasva/sprite_v14.png");
+    background-position: -275px -68px;
+    background-size: 1247px;
+    width: 24px;
+    height: 24px;
+    display: inline-block;
+}
+.mclosebtn{
+    background: url("https://imagescdn.tasva.com/img/app/brands/tasva/sprite_v14.png");
+    background-position: -194px -46px;
+    background-size: 900px;
+    width: 24px;
+    height: 24px;
+    display: inline-block;
+}
+    .filterBody{
+    flex:1;
+    display:flex;
+    overflow:visible;
+    width: 100%;
+}
+
+.filterCategories{
+    flex: 0 0 40.333%;
+    overflow-y: auto;
+    height: 100%;
+    overflow-y:auto;
+}
+
+.filterdiv{
+        border-top: 1px solid #fff;
+    flex-direction: row;
+    padding: 16px 17px 15px 21px;
+    background-color: inherit;
+    border-bottom: 1px solid #fff;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+}
+.activeFilter{
+    background:white;
+    font-weight:600;
+}
+
+
+.filterOptions{
+    flex:1;
+    position: relative;
+    padding: 18px 18px 18px 24px;
+    background:#fff;
+    height:100%;
+    overflow-y:auto;
+    display:flex;
+    flex-direction:column;
+       animation: slideUpoptions .5s cubic-bezier(.25,.8,.25,1);
+}
+@keyframes slideUpoptions{
+    from{
+        transform: translateY(900px);
+        opacity:0;
+    }
+    to{
+        transform: translateY(0);
+        opacity:1;
+    }
+}
+
+.filterChip{
+    padding: 3px 10px;
+    background-color: hsla(0, 0%, 89%, .302);
+    border-radius: 20px;
+    gap: 4px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 11px;
+     white-space: nowrap;
+}
+
+
+.fiteritem{
+        flex-direction: row;
+    gap: 7px;
+    margin-bottom: 17px;
+    display: flex;
+    align-items: baseline;
+    justify-content: flex-start;
+}
+
+.checkdappa{
+    border:.5px solid #c2c2c2;
+    width:15px;
+    height:16px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+}
+
+.checkdappa.checked{
+    background:#fff;
+    border-color:#111;
+}
+
+.checkdappa.checked::after{
+    content:"✓";
+    color:#111;
+    font-size:11px;
+}
+
+
+.checkdeets{
+    color: #11110f;
+    text-transform: capitalize;
+    font-size: 14px;
+    font-family: NotoSansRegular;
+    line-height: 20px;
+    letter-spacing: .14px;
+}
+
+    .filterFooter{
+    width: 100%;
+        display: flex;
+        gap: 11px;
+    padding: 12px 10px;
+    background-color: #fff;
+    box-shadow: 0 0 6px hsla(0, 0%, 49%, .161);
+}
+
+
+
+.btnfoot{
+    flex: 1 1;
+    padding: 9px 0;
+    border: .5px solid #2b2b26;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 41px;
+    
+    text-transform: uppercase;
+    font-size: 16px;
+    font-family: "Noto Sans",sans-serif;
+    line-height: 21px;
+    letter-spacing: .48px;
+}
+.btnfoot button{
+    all:unset;
+}
+
+.btnfoot.filter{
+    border: none;
+    color: #fff;
+    background-color: #b8b8b8;
+}
+.appliedfilters{
+    height: 52px;
+    margin-bottom: 8px;
+    background-color: #fff;
+    padding: 14px;
+    gap: 16px;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    overflow-x: auto;
+}
+.nofilter{
+    color: #888;
+    margin-left: 10px;
+    font-size: 12px;
+    font-family: "Noto Sans",sans-serif;
+    line-height: 24px;
+    letter-spacing: .12px;
+}
+
+.colorOption{
+  
+    gap: 7px;
+    margin-bottom: 17px;
+        display: flex;
+    align-items: baseline;
+    justify-content: flex-start;
+
+    color: #11110f;
+    text-transform: capitalize;
+    font-size: 14px;
+    font-family: "Noto Sans",sans-serif;
+    line-height: 20px;
+    letter-spacing: .14px;
+}
+.colorcircle{
+    
+    display:inline-block;
+
+    width:18px;
+    height:18px;
+    border-radius:50%;
+    border:1px solid #ccc;
+    
+}
+.pricebox{
+    width:100%;
+    padding:20px;
+    margin-bottom: 20px;
+    display: flex;
+    justify-content: center;
+
+    gap: 75px;
+}
+.pricel{
+    width: 300px;
+
+}
+.pricelabel{
+    display: flex;
+    gap: 10px;
+  
+    
+    align-items: center;
+    justify-content: center;
+}
+.pricelbtn{
+        overflow: hidden;
+    border: .5px solid #c2c2c2;
+    padding: 3px 8px;
+    color: #888;
+    background-color: hsla(0, 0%, 89%, .302);
+    width: 70px;
+    height: 22px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    font-size: 12px;
+    font-family: 'Noto Sans', sans-serif;
+
+    line-height: 16px;
+    letter-spacing: 0;
+}
+.sliderWrapper{
+    position:relative;
+    width:100%;
+    height:30px;
+}
+
+.sliderTrack,
+.sliderRange{
+    pointer-events:none;
+}
+
+.sliderTrack{
+    position:absolute;
+    width:100%;
+    height:2px;
+    background:#e5e5e5;
+    top:50%;
+    transform:translateY(-50%);
+    border-radius:10px;
+}
+.sliderRange{
+    position:absolute;
+    height:2px;
+    background:#e5d176;
+    top:50%;
+    transform:translateY(-50%);
+    border-radius:10px;
+}
+.thumb{
+    position:absolute;
+    width:100%;
+    pointer-events:none;
+    appearance:none;
+    -webkit-appearance:none;
+    background:none;
+}
+.thumb::-webkit-slider-thumb{
+      margin-top:10px;
+    pointer-events:auto;
+
+    appearance:none;
+    -webkit-appearance:none;
+
+    width:10px;
+    height:10px;
+    border-radius:50%;
+    background:#e5d176;
+    cursor:pointer;
+}
+
+.mproductcard{
+    display: flex;
+    flex-direction: column;
+    position: relative;
+        
+    margin-bottom: 30px;
+    /* border: 1px solid black; */
+   
+
+
+}

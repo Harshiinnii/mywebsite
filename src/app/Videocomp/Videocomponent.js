@@ -72,8 +72,9 @@ export default function VideoComponent(){
                         </div>
                     ))}
                     </div>
-                </div>
 
+
+                </div>
                 <div className="spriteholder">
                     <button className="arrow up" onClick={leftslide}>
                         <svg viewBox="0 0 36 36" className="arrow-svg">
@@ -96,6 +97,7 @@ export default function VideoComponent(){
                         </svg>
                     </button>
                 </div>
+
 
  </>
              ) : (

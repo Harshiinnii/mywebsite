@@ -1,17 +1,31 @@
 .category-page {
-  margin-top: 92px;
-  padding: 40px;
+  margin-top: 100px;
   display: flex;
-  justify-content: center;
+  flex-direction: column;
+
  
 }
 
-.category-page h1 {
 
-  font-size: 28px;
-  font-family: 'Noto Sans', sans-serif;
-     font-weight: 500;
-  text-transform: capitalize;
-  
+.desktop{
+    display:block;
+}
 
+.mobile{
+    display:none;
+}
+
+@media (max-width:768px){
+    .category-page {
+        margin-top: 60px;
+    }
+
+    .desktop{
+        display:none;
+    }
+
+    .mobile{
+        display:block;
+    }
+    
 }

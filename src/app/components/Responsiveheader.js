@@ -3,6 +3,7 @@ import Header from "./header/Header";
 import Dheader from "./dheader/Dheader";
 import { useEffect, useState } from "react";
 
+
 export default function Responsiveheader() {
   const [mobile, setMobile] = useState(false);
 
@@ -17,5 +18,9 @@ export default function Responsiveheader() {
 }, []);
 
 
-  return <>{mobile ? <Header /> : <Dheader />}</>;
+  return <>{
+    mobile ? <Header /> : <Dheader />}
+    
+  
+  </>;
 }

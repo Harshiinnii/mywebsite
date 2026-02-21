@@ -9,7 +9,7 @@
     position: fixed;
     top: 0;
     width: 100%;
-    z-index: 2000;
+    z-index: 5000;
 }
 
 
@@ -112,7 +112,7 @@ a{
 .sprite.s{
     background: url(https://imagescdn.tasva.com/img/app/brands/tasva/sprite_v14.png);
     background-position: -150px 1061px;
-    background-size: 1247px;
+    background-size: 1247px;    
     scale: 1.05;
     width: 22px;
     height: 20px;
@@ -124,6 +124,7 @@ a{
     scale: 1.05;
     width: 21px;
     height: 21px;
+     display:inline-block;
 }
 
 .wishlist-icon{

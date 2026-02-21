@@ -1,13 +1,22 @@
-import { useState} from "react"
+import { useState,useEffect} from "react"
 import "./Dheader.css"
 import Megamenu from "./Megamenu"
-import { useRouter } from "next/navigation";
-import Menudata from "./Menudata";
 
+import { useRouter } from "next/navigation";
 import { useSelector } from "react-redux";
 
-const menu=["New Arrival","Wedding","Clothing","Accessories","Tasva at LFW","Discover Tasva"]
 export default function Dheader(){
+
+    const [menudata, setMenudata] = useState(null);
+
+    useEffect(()=>{
+        const fetchmenu = async()=>{
+            const res= await fetch("/api/menu")
+            const data=await res.json()
+            setMenudata(data)
+        }
+     fetchmenu()
+    },[])
 
     const [activemenu,setActivemenu]=useState(null)
       const router = useRouter();
@@ -58,7 +67,7 @@ const wishlistCount = useSelector(
           <div className="bottomheader">
               <span className="sprite tasva"></span>
               <div className="middle">
-                      {Menudata.results.map((item)=>(
+                      {menudata?.results.map((item)=>(
                           <div
                           key={item.menuL0LinkId}
                           className="ddm"
@@ -76,6 +85,7 @@ const wishlistCount = useSelector(
                           {activemenu === item.name &&
                               <Megamenu
                               menuname={item.name}
+                              menudata={menudata}
                               closemenu={()=>setActivemenu(null)}
                               
                               />

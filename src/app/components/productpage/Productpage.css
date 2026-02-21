@@ -1,0 +1,463 @@
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box  ;
+}
+.head{
+    font-size: 30px;
+    display: flex;
+    
+    color: #11110f;
+    margin: 32px 0 16px;
+    padding: 0 100px;
+}
+.mainblock{
+    padding: 0 100px;
+    display: flex;
+    flex-direction: column;
+
+    
+}
+.filtertop{
+    width: 100%;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+}
+
+
+.filterhead{
+    
+    
+    position: sticky;
+    top: 92px; 
+    background: white;
+    z-index: 999;
+   
+    border-top: .1px solid #dcdbdb;
+    border-bottom: .1px solid #dcdbdb;
+    padding: 20px 10px;
+
+    transition: padding .3s ease;
+    display: flex;
+     flex-direction: column;
+    /* flex-wrap: wrap; */
+
+    
+    font-size: 14px;
+    font-family: 'Noto Sans',sans-serif;
+    font-weight: 500;
+
+
+
+}
+.appliedFilters{
+    flex-wrap: wrap;
+    gap: 16px 8px;
+    margin-bottom: 23.5px;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+   
+}
+.filterChip{
+    padding: 3px 10px;
+    background-color: hsla(0, 0%, 89%, .302);
+    border-radius: 20px;
+    gap: 4px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 11px;
+     white-space: nowrap;
+    
+}
+
+.closebtn{
+    display:inline-block; 
+
+    width:16px;
+    height:20px;
+
+    background-image:url("https://imagescdn.tasva.com/img/app/brands/tasva/sprite_v14.png");
+        background-position: -96px -19px;
+    background-size:1247px;
+    background-repeat:no-repeat;
+
+    cursor:pointer;
+        transform: scale(.8);
+
+}
+
+.clearall{
+    cursor: pointer;
+    text-decoration: underline;
+}
+
+
+
+.sort{
+    cursor:pointer;
+ 
+}
+.sortdropdown{
+    position:absolute;  
+    top:40px;
+    left:0;
+    width: 179px;
+    background:white;
+    border-radius:8px;
+
+    box-shadow:0 10px 25px rgba(0,0,0,.12);
+
+    padding:26px 0;
+    z-index:2000;
+}
+.sortoption{
+    padding: 4px 30px;
+    margin-bottom: 3px;
+   
+    font-size:14px;
+    font: 'Noto Sans',sans-serif;
+    cursor:pointer;
+}
+
+.sortoption:hover{
+    background:#f5f5f5;
+}
+.activeSort{
+    font-weight:600;
+}
+
+.dropdown{
+    
+    position:absolute;
+    top:90%;
+
+    left: 0;
+    width: 100%;
+
+    background: white;
+    padding: 20px;
+   
+    display:flex;
+    justify-content: center;
+    gap: 12px;
+    padding: 10px 100px;
+
+    z-index: 1000;
+
+    /* border: 1px solid black; */
+}
+.filterlabel{
+    text-transform: uppercase;
+}
+.ddmain{
+    padding: 22px 0 10px ;
+    
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 22px 40px; 
+}
+
+.checkbox{
+    display: flex;
+    align-items: center;   
+    gap: 8px;            
+    cursor: pointer;
+font: 400 14px 'Noto Sans', sans-serif;
+
+}
+.checkbox input{
+    display:none;
+}
+
+.customBox{
+    width:16px;
+    height:16px;
+    border:1px solid #999;
+    background:white;
+
+    display:inline-flex;
+    align-items:center;
+    justify-content:center;
+
+    transition:.15s ease;
+}
+.customBox::after{
+    content:"✓";
+    font-size:11px;
+    color:#222;
+
+    transform:scale(0);
+    transition:.15s ease;
+}
+.checkbox input:checked + .customBox{
+    background:#eee;
+    border-color:#777;
+}
+
+.checkbox input:checked + .customBox::after{
+    transform:scale(1);
+}
+
+.checkboxcolor{
+    display: flex;
+    gap: 10px;
+}
+.colorcircle{
+    
+    display:inline-block;
+
+    width:18px;
+    height:18px;
+    border-radius:50%;
+    border:1px solid #ccc;
+}
+
+.pricebox{
+    width:100%;
+    padding:20px;
+    margin-bottom: 20px;
+    display: flex;
+    justify-content: center;
+
+    gap: 75px;
+}
+.pricel{
+    width: 300px;
+
+}
+.pricelabel{
+    display: flex;
+    gap: 10px;
+  
+    
+    align-items: center;
+    justify-content: center;
+}
+.pricelbtn{
+        overflow: hidden;
+    border: .5px solid #c2c2c2;
+    padding: 3px 8px;
+    color: #888;
+    background-color: hsla(0, 0%, 89%, .302);
+    width: 70px;
+    height: 22px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    font-size: 12px;
+    font-family: 'Noto Sans', sans-serif;
+
+    line-height: 16px;
+    letter-spacing: 0;
+}
+.sliderWrapper{
+    position:relative;
+    width:100%;
+    height:30px;
+}
+
+.sliderTrack,
+.sliderRange{
+    pointer-events:none;
+}
+
+.sliderTrack{
+    position:absolute;
+    width:100%;
+    height:2px;
+    background:#e5e5e5;
+    top:50%;
+    transform:translateY(-50%);
+    border-radius:10px;
+}
+.sliderRange{
+    position:absolute;
+    height:2px;
+    background:#e5d176;
+    top:50%;
+    transform:translateY(-50%);
+    border-radius:10px;
+}
+.thumb{
+    position:absolute;
+    width:100%;
+    pointer-events:none;
+    appearance:none;
+    -webkit-appearance:none;
+    background:none;
+}
+.thumb::-webkit-slider-thumb{
+      margin-top:10px;
+    pointer-events:auto;
+
+    appearance:none;
+    -webkit-appearance:none;
+
+    width:10px;
+    height:10px;
+    border-radius:50%;
+    background:#e5d176;
+    cursor:pointer;
+}
+
+
+.applybtn{
+    padding: 8px ;
+    width:130px;
+    height: 39px;
+  
+
+    border:1px solid black;
+    background:white;
+    cursor:pointer;
+    font-weight:600;
+    font-size: 13px;
+ 
+}
+
+.sort{
+    display: flex;
+    justify-content: flex-start;
+    margin-right: 20px  ;
+    gap: 5px;
+}
+
+.sortsprite{
+        background: url("https://imagescdn.tasva.com/img/app/brands/tasva/sprite_v14.png");
+        background-position: -608px 1107px;
+        background-size: 1247px;
+    width: 13px;
+    height: 15px;
+    transform: scale(.8);
+    margin-top: 3px;
+    margin-bottom: -3px;
+}
+.sortspriteopen{
+    background-position: -645px 1107px;
+}
+
+.rightside{
+    gap: 20px 40px;
+    flex-wrap: wrap;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+}
+
+.rsd{
+    display: flex;
+    justify-content: flex-start;
+  
+    gap: 5px;
+
+    cursor: pointer;
+}
+
+.rsdsprite{
+        background: url("https://imagescdn.tasva.com/img/app/brands/tasva/sprite_v14.png");
+        background-position: -608px 1107px;
+        background-size: 1247px;
+    width: 13px;
+    height: 15px;
+    transform: scale(.8);
+    margin-top: 3px;
+    margin-bottom: -3px;
+}
+.rsdspriteopen{
+    background-position: -645px 1107px;  
+}
+
+.products{
+    margin-top: 30px;
+}
+
+.productbox{
+    display:grid;
+    grid-template-columns: repeat(3, 1fr);
+    column-gap:30px;
+}
+
+.productcard{
+    display: flex;
+    flex-direction: column;
+    position: relative;
+     min-width:0; 
+    margin-bottom: 40px;
+    
+
+}
+.top{
+    width: 100%;
+     aspect-ratio: 2 / 3;
+       position:relative; 
+    overflow: hidden;
+}
+
+.top img{
+    width: 100%;
+   height:100%;
+    object-fit: cover;
+}
+
+
+
+.top .swiper{
+    width:100%;
+    height:100%;
+}
+
+.top .swiper-slide{
+    width:100%;
+    height:100%;
+}
+
+
+.bottom{
+    display: flex;
+    flex-direction: column;
+}
+
+.deets{
+    display: flex;
+    flex-direction: column;
+}
+.title{
+    margin-bottom: 4px;
+}
+
+
+.plpsprite {
+  background: url("https://imagescdn.tasva.com/img/app/brands/tasva/sprite_v14.png");
+  background-size: 1247px;
+  display: inline-block;
+  background-position: center;
+  cursor: pointer;
+
+   display: flex;
+  align-items: center;
+  justify-content: center;
+
+  position:absolute;
+    top:8px;
+    right:8px;
+    z-index:5;  
+}
+
+
+.wishlist {
+  
+  width: 24px;
+  height: 24px;
+
+  background-position: -319px 1061px; 
+ 
+}
+
+.wishlist.active {
+  background-position: -362px 1061px; 
+}

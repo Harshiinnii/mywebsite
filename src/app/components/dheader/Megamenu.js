@@ -1,8 +1,8 @@
-import Menudata from "./Menudata";
-import Megamenucolumn from "./Megamenucolumn"
-export default function Megamenu({menuname,closemenu}){
 
-    const menu= Menudata.results.find(m=> m.name === menuname)
+import Megamenucolumn from "./Megamenucolumn"
+export default function Megamenu({menuname,closemenu,menudata}){
+
+    const menu= menudata.results.find(m=> m.name === menuname)
    
     const hoverMedia = menu?.media?.menuHover || [];
 
